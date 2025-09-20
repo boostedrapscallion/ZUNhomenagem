@@ -1,0 +1,233 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    padding-top: 10vh;
+}
+#topo{
+    border-bottom: solid 1vh black;
+    background-image: url(/zun/assets/misc/background.png);
+    background-size: 100%;
+    width: 100%;
+    height: 10vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    box-sizing: content-box;
+    display: flex;
+    align-items: center;
+}
+.header-title{
+    font-size: 4vw; 
+    color: white; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    margin-left: 3%;
+}
+#audio{
+    position: relative;
+    left: 55%;
+    height: 60%;
+    width: 20%;
+}
+#body2{
+    background-image: url(https://i.ytimg.com/vi/dWEXyGsePbk/maxresdefault.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    align-items: flex-start;
+}
+#lef2, #righ2 {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+#left{
+    background-image: url(https://static.wikia.nocookie.net/touhou/images/3/39/Dream_World.png);
+    min-height: 120%;
+    width: 95%;
+    border: solid 7px white;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px;
+    justify-content: space-evenly;
+}
+.text{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    -webkit-text-stroke: 1px black;
+    font-size: 50px;
+    margin-top: 5px;
+}
+.sub-text{
+    color: white; 
+    font-size: 35px; 
+    -webkit-text-stroke: 1px black; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    margin-left: 10px; 
+    margin-top: 60px;
+}
+.imagemleft{
+    margin-left: 10px;
+    margin-top: 33%;
+    border: solid 3px black;
+    max-width: 90%;
+    height: auto;
+}
+
+.imagemleft-2 { margin-top: 90%; }
+.imagemleft-3 { margin-top: 160%; }
+
+#right{
+    background-image: url(https://static.wikia.nocookie.net/touhou/images/3/39/Dream_World.png);
+    border: solid 7px white;
+    border-radius: 20px;
+    min-height: 100%;
+    width: 95%;
+    margin-left: 4%;
+    display: flex;
+    padding: 10px;
+}
+.right-content{
+    text-align: center;
+}
+.image-column{
+    display: flex; 
+    flex-direction: column;
+}
+.imagemright{
+    width: 90%;
+    height: auto;
+    margin: 15px auto;
+    border: solid 3px black;
+}
+#right2{
+    background-image: url(https://static.wikia.nocookie.net/touhou/images/3/39/Dream_World.png);
+    border: solid 7px white;
+    border-radius: 20px;
+    min-height: 64vh;
+    width: 95%;
+    margin-left: 4%;
+    margin-top: 7%;
+    display: flex;
+    padding: 10px;
+}
+.description-text{
+    color: white; 
+    font-size: 30px; 
+    -webkit-text-stroke: 1px black; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    margin-left: 20px; 
+    margin-top: 70px;
+}
+.description-text2{
+    color: white; 
+    font-size: 30px; 
+    -webkit-text-stroke: 1px black; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    margin-left: 20px; 
+    margin-top: 100px;
+}
+#bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: solid 1vh black;
+    border-bottom: solid 1vh black;
+    background-image: url(https://static.wikia.nocookie.net/touhou/images/3/39/Dream_World.png);
+    min-height: 110vh;
+    padding: 20px;
+}
+#quotation{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 2%;
+}
+#imagembottom{
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin-left: 2%;
+}
+#zun{
+    margin-left: 2%;
+    margin-right: 2%;
+    width: 10vw;
+}
+#dumb{
+    width: 50%;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    #topo {
+        height: auto;
+        flex-direction: column;
+        padding: 10px 0;
+        background-size: 240%;
+    }
+    .header-title {
+        font-size: 7vw;
+    }
+    #audio {
+        position: static;
+        width: 80%;
+        margin-top: 10px;
+    }
+    body {
+        padding-top: 100px;
+    }
+
+    #body2 {
+        flex-direction: column;
+        align-items: center;
+    }
+    #lef2, #righ2 {
+        width: 100%;
+    }
+    #left, #right, #right2 {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    #left {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #bottom {
+        flex-direction: column;
+        height: auto;
+    }
+    #imagembottom, #quotation, #zun {
+        width: 90%;
+        margin-left: 0;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    #dumb {
+        width: 100%;
+        margin: auto;
+    }
+
+    
+    .text {
+        font-size: 35px;
+    }
+    .sub-text {
+        font-size: 22px;
+        margin-top: 20px;
+    }
+    .description-text{
+        font-size: 20px;
+        margin-top: 20px;
+    }
+}
